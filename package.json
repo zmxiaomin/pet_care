@@ -1,0 +1,14 @@
+{
+  "name": "pet-care",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Node.js dynamic web application for a pet grooming studio.",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
